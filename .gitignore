@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.netlify/
+.env
+.env.local
+data/store.json
+data/media/
+.DS_Store
+*.log

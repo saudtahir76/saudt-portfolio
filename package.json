@@ -1,0 +1,20 @@
+{
+  "name": "saudt-portfolio",
+  "version": "2.0.0",
+  "description": "Saud T. — Performance Marketing & Digital Growth Portfolio with Netlify Blobs CMS Backend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "test": "node --test tests/api.test.mjs",
+    "preview": "node server/local-server.mjs",
+    "start": "node server/local-server.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.1"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^3.0.0",
+    "vite": "^6.0.5"
+  }
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#F6F5F1"/>
+  <!-- Top Corporate Header -->
+  <rect width="1200" height="80" fill="#0E1B2A"/>
+  <rect x="64" y="24" width="32" height="32" rx="6" fill="#D99B38"/>
+  <path d="M82 30 L74 42 H81 L78 51 L88 38 H81 L82 30Z" fill="#0E1B2A"/>
+  <text x="110" y="47" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">STARK QA</text>
+  <text x="480" y="45" font-family="system-ui, sans-serif" font-size="14" fill="#C5D0DE">MEP Contracting</text>
+  <text x="625" y="45" font-family="system-ui, sans-serif" font-size="14" fill="#C5D0DE">Switchgear &amp; Supply</text>
+  <text x="795" y="45" font-family="system-ui, sans-serif" font-size="14" fill="#C5D0DE">Safety Standards</text>
+  <rect x="976" y="22" width="160" height="36" rx="6" fill="#D99B38"/>
+  <text x="1007" y="45" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0E1B2A">Request Tender</text>
+
+  <!-- Hero Section -->
+  <text x="64" y="162" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2" fill="#B57917">DOHA, QATAR · INDUSTRIAL ELECTRICAL &amp; GENERAL TRADING</text>
+  <text x="64" y="226" font-family="system-ui, sans-serif" font-size="48" font-weight="800" fill="#0E1B2A">Powering Commercial</text>
+  <text x="64" y="284" font-family="system-ui, sans-serif" font-size="48" font-weight="800" fill="#0E1B2A">Infrastructure Safely.</text>
+  <text x="64" y="338" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Turnkey electrical engineering, low-voltage switchgear distribution,</text>
+  <text x="64" y="364" font-family="system-ui, sans-serif" font-size="17" fill="#475569">and certified industrial supply across commercial projects in Qatar.</text>
+
+  <rect x="64" y="402" width="204" height="48" rx="8" fill="#0E1B2A"/>
+  <text x="95" y="431" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Corporate Capability →</text>
+  <rect x="284" y="402" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="320" y="431" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#0E1B2A">24/7 Site Support</text>
+
+  <!-- Right Architectural Card -->
+  <rect x="668" y="130" width="468" height="330" rx="14" fill="#0E1B2A"/>
+  <rect x="698" y="160" width="408" height="176" rx="10" fill="#172A40" stroke="#284361"/>
+  <path d="M732 294 L802 238 L866 262 L958 194 L1068 212" stroke="#D99B38" stroke-width="4" fill="none"/>
+  <circle cx="802" cy="238" r="5" fill="#D99B38"/>
+  <circle cx="958" cy="194" r="5" fill="#D99B38"/>
+  <text x="722" y="196" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E2E8F0">KAHRAMAA &amp; IEC COMPLIANT SYSTEMS</text>
+  <text x="702" y="378" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">99.94% Operational Uptime</text>
+  <text x="702" y="408" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">Preventive maintenance &amp; certified HV/LV supply chain</text>
+
+  <!-- 3 Service Cards -->
+  <rect x="64" y="516" width="336" height="174" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="92" y="564" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0E1B2A">Electrical Contracting</text>
+  <text x="92" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">Commercial fit-outs, power distribution</text>
+  <text x="92" y="618" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">panels, and industrial cabling.</text>
+
+  <rect x="432" y="516" width="336" height="174" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="460" y="564" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0E1B2A">Industrial Trading</text>
+  <text x="460" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">Authorized supply of circuit breakers,</text>
+  <text x="460" y="618" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">LED fixtures, and safety PPE.</text>
+
+  <rect x="800" y="516" width="336" height="174" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="828" y="564" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0E1B2A">Facility Maintenance</text>
+  <text x="828" y="596" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">Annual AMC contracts, load testing,</text>
+  <text x="828" y="618" font-family="system-ui, sans-serif" font-size="14" fill="#64748B">and thermal safety inspections.</text>
+</svg>
